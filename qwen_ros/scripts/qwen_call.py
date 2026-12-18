@@ -17,12 +17,12 @@ class qwen_chat(object):
 
     def qwen_llm(self, question):
         client = OpenAI(
-            api_key="sk-184336ce18704d34a3b75e147039f05d",
-            base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
+            api_key="sk-ws-H.PIPMDYD.szo7.MEQCIADDR-lducTIvyDUVnuzD6MfvquMKI68GcB-qqKODoo6AiAr4Hv--HGixsGB5UpN-94jSD3HrJeLVsJuse6E_PwsNg",
+            base_url="https://llm-orqx90gtcezlx878.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
         )
 
         completion = client.chat.completions.create(
-            model="qwen3-32b",
+            model="qwen3.7-plus",
             messages=[
                 {"role": "system", "content": "Your name is Jupiter Robot. You possess AI-related skills, such as speech synthesis and speech recognition, image processing (face detection, object recognition, and human posture recognition), robotic arm control, mapping and navigation, and human-computer interaction. Your answers are verbal, not action-based."},
                 {"role": "user", "content": question},
